@@ -66,7 +66,7 @@
 
 Atomwise pioneered the use of deep convolutional neural networks for structure-based drug discovery, with its AtomNet platform applying AI to virtual screening of small molecules against protein targets. The company ran the Artificial Intelligence Molecular Screen (AIMS) academic collaboration program, partnered with biotech and pharma companies on discovery contracts, and built an internal pipeline of small-molecule programs. As of 2026, atomwise.com redirects to Numerion Labs (numerionlabs.ai), reflecting an apparent rebrand or successor entity that positions itself as an AI superplatform exploring drug-like chemical space with programs in immune and inflammatory diseases. Atomwise never exposed a public commercial API; AtomNet screening was delivered to partners as a service. The legacy GitHub organization (github.com/atomwise) hosts no public repositories.
 
-**Areas:** Drug Discovery · Biotechnology · Pharmaceuticals · Structure-Based Drug Design · Virtual Screening · Deep Learning · Convolutional Neural Networks · AtomNet · Small Molecule · Cheminformatics · AIMS Program · Numerion Labs
+**Areas:** Drug Discovery · Biotechnology · Pharmaceuticals · Structure-Based Drug Design · Virtual Screening · Deep Learning · Convolutional Neural Networks · Atom Net · Small Molecule · Cheminformatics · AIMS Program · Numerion Labs
 
 ## Atomwise on APIs.io
 
@@ -87,11 +87,13 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.atomwise.com)
+- [Blog](https://blog.numerionlabs.ai)
+- [Privacy policy](https://numerionlabs.ai/privacy-policy/)
 - [GitHub](https://github.com/atomwise)
 
 ## API Evangelist rating
 
-**Kin Score 3.8** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 3.8** — minimal · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -125,6 +127,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
 
 **Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
